@@ -5,15 +5,19 @@
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 
+html{
+    scrollbar-color: #e8ebef #545D8C; 
+}
+
 body{
-    background-color: #C7C3BA; /*160 129 166*//*135, 166, 129*//*165, 166, 129*/
+    background-color: #e8ebef; /*160 129 166*//*135, 166, 129*//*165, 166, 129*/
 }   
 /* cima;direira;esquerda;baixo */
 /* cima;direira esquerda;baixo */
 /* cima baixo; esquerda direita*/
 header{
     background-color:#545D8C; 
-    border-bottom: 1rem solid #29201B;
+    border-bottom: 1rem solid #52597a;
     padding: 2rem  0 0 0;
     text-align: center;
 }
@@ -38,14 +42,22 @@ nav ul{
     justify-content: center;
 }
 
-nav ul li{
-    border-color: #797E96;
-}
 nav ul a{
     text-decoration: none;
-    margin: 1rem 3rem;
-    display: block;
-    color: #ffffff;
+    color: #000000;
+    background-color: #e8ebef;
+    display:inline-block;
+    border: 2px solid #52597a;
+    border-radius: 10px;
+    padding: 8px 16px;
+    margin: 5px;
+    transition: background-color 0.3s, transform 0.3s ;
+}
+
+nav a:hover{
+    color: #F6F5F4;
+    background-color: #52597a;
+    transform: scale(1.05);
 }
 
 .container{
@@ -57,9 +69,8 @@ nav ul a{
 .Info_Box{
     padding: 1.6rem 4rem 3rem 4rem;
     border-radius: 10px;
-    box-shadow: 0 4px 40px rgba(0, 0, 0, 0.05);
-    width: 2000 ;
-    max-width: 90% ;
+    box-shadow: 0 4px 40px rgba(0, 0, 0, 0.15);
+    max-width: 100% ;
     background-color: #EDE9E8;
 }
 
@@ -88,8 +99,14 @@ footer{
     text-align: center;;
 }
 
-footer .Info_Box{
+footer div{
+    background-color: #545D8C;
     box-shadow: 0 4px 40px rgba(0, 0, 0, 0.2);
-    padding-bottom: 0px;
-    border-radius:  10px 10px 0 0;
+    padding: 30px 0px ;
+    color: #F6F5F4;
+}
+
+footer a{
+    text-decoration: none;
+    color: #cbe9ff;
 }
